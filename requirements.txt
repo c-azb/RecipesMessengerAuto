@@ -1,0 +1,19 @@
+
+fastapi
+uvicorn
+
+langchain
+langchain_community
+langgraph
+langchain-pinecone #pinecone
+#langchain-groq
+langchain-google-genai
+langchain-mcp-adapters
+
+#Only for local development
+langchain-ollama
+pypdf #extract data to create vdb
+pyngrok #expose locally for tests
+
+#mcp server for vectordb
+mcp
